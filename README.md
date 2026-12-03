@@ -32,7 +32,7 @@
 - `section`：`all`（默认）/ `identity` / `runtime` / `plugins` / `models` / `usage` / `hardware`，也接受中文（全部、身份、版本、插件、模型、用量、花费、硬件）。
 - `send_card`：为 true 时同时把状态卡片发到当前聊天（与命令共用冷却）。
 
-工具结果末尾会提醒规划器把相关事实写进 `reply` 工具的 `reply_reference`——回复器看不到工具结果。
+工具结果末尾会提醒规划器把相关事实写进 `reply` 工具的 `chat_anlyze`——回复器看不到工具结果。
 
 ## 配置
 

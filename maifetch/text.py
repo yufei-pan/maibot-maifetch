@@ -20,7 +20,7 @@ from maifetch.fmt import (
 from maifetch.snapshot import Snapshot
 
 INJECTION_TAG = "【maifetch·自身信息】"
-REPLY_HINT = "（回复用户时，请把与问题相关的事实写进 reply 工具的 reply_reference，回复器看不到本工具结果。）"
+REPLY_HINT = "（回复用户时，请把与问题相关的事实写进 reply 工具的 chat_anlyze，回复器看不到本工具结果。）"
 SECTIONS: tuple[str, ...] = ("all", "identity", "runtime", "plugins", "models", "usage", "hardware")
 
 _SECTION_ALIASES: dict[str, str] = {
